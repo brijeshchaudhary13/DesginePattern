@@ -1,5 +1,3 @@
-# Design Patterns Master Course
-
 # Lesson 2 — Factory Method Pattern (Creational Pattern)
 
 Before we begin, remember the mindset shift:
